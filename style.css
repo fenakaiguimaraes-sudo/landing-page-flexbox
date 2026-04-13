@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #111;
+    color: white;
+}
+
+.header nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    background: #333;
+    color: white;
+    text-align: center;
+}
+
+/* CONTEÚDO */
+.conteudo {
+    display: flex;
+    padding: 40px;
+    gap: 20px;
+    align-items: center;
+}
+
+.conteudo img {
+    width: 300px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    flex: 1 1 200px;
+    background: #f4f4f4;
+    padding: 15px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: blue;
+}
+
+/* FOOTER */
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+    background: #111;
+    color: white;
+}
+@media (max-width: 768px) {
+    .conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+}
